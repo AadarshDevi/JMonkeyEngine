@@ -2,6 +2,8 @@ package org.cryosarcticv;
 
 public class Launcher {
     public static void main(String[] args) {
-        new Main().start();
+        Main main = new Main();
+        main.setShowSettings(true);
+        main.start();
     }
 }
