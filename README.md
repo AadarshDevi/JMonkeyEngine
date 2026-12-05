@@ -177,3 +177,4 @@ git add .gitattributes
 1. App --> Launcher
 2. AppTest --> Launcher
 3. com.example.App --> org.{company}.Launcher
+4. Create `public class Main extends SimpleApplication` where `import com.jme3.app.SimpleApplication;`
