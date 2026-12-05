@@ -19,9 +19,20 @@ public class Main extends SimpleApplication {
 
         MeshFactory meshFactory = new MeshFactory(assetManager);
 
-        Spatial model1 = meshFactory.loadRemoteModel("https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/");
-        model1.setLocalTranslation(new Vector3f(-4, 0, 0));
-        rootNode.attachChild(model1);
+//        Spatial model1 = meshFactory.loadRemoteModel("https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/");
+//        model1.setLocalTranslation(new Vector3f(-4, 0, 0));
+//        rootNode.attachChild(model1);
+
+
+        String filepath = "Models/Trash_Bin_1.glb";
+        Spatial model = assetManager.loadModel(filepath);
+        model.updateGeometricState();
+        model.setLocalTranslation(new Vector3f(-4, 0, 0));
+        BoundingBox bounds = new BoundingBox();
+        bounds.mergeLocal(model.getWorldBound());
+        float height = Math.max(0.001f, bounds.getYExtent() * 2f);
+        model.setLocalScale(2.5f / height);
+        rootNode.attachChild(model);
 
         Geometry box1 = meshFactory.createBasicBox(ColorRGBA.Cyan);
         box1.setLocalTranslation(new Vector3f(2, 2, 2));
