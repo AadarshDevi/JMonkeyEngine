@@ -16,6 +16,9 @@ public class Main extends SimpleApplication {
         flyCam.setZoomSpeed(5f);
 
         viewPort.setBackgroundColor(new ColorRGBA(.12f, .16f, .22f, 1));
+
+        MeshFactory meshFactory = new MeshFactory(assetManager);
+
         Geometry box1 = meshFactory.createBasicBox(ColorRGBA.Cyan);
         box1.setLocalTranslation(new Vector3f(2, 2, 2));
         rootNode.attachChild(box1);
