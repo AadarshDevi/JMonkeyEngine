@@ -31,4 +31,6 @@ public class MeshFactory {
         bounds.mergeLocal(model.getWorldBound());
         float height = Math.max(0.001f, bounds.getYExtent() * 2f);
         model.setLocalScale(2.5f / height);
+        return model;
+    }
 }
