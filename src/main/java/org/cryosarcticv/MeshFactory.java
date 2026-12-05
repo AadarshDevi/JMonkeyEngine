@@ -24,4 +24,5 @@ public class MeshFactory {
         box.setMaterial(material);
         return box;
     }
+        assetManager.registerLocator(urlPath, UrlLocator.class);
 }
