@@ -8,13 +8,13 @@ import com.jme3.scene.Geometry;
 public class Main extends SimpleApplication {
     @Override
     public void simpleInitApp() {
-        Geometry box = new Geometry("Box", new Box(1, 1, 1));
-        Material material = new Material(assetManager, "Common/MatDefs/Misc/Unshaded.j3md");
-        material.setColor("Color", ColorRGBA.Cyan);
-        box.setMaterial(material);
-        rootNode.attachChild(box);
         flyCam.setMoveSpeed(12f);
         flyCam.setRotationSpeed(2f);
         flyCam.setZoomSpeed(5f);
+        Geometry box1 = BoxFactory.createBasicBox(assetManager, ColorRGBA.Cyan);
+        box1.setLocalTranslation(new Vector3f(2, 2, 2));
+        Geometry box2 = BoxFactory.createBasicBox(assetManager, ColorRGBA.Green);
+        rootNode.attachChild(box1);
+        rootNode.attachChild(box2);
     }
 }
