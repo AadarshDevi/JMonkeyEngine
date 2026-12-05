@@ -14,5 +14,8 @@ public class Main extends SimpleApplication {
         material.setColor("Color", ColorRGBA.Cyan);
         box.setMaterial(material);
         rootNode.attachChild(box);
+        flyCam.setMoveSpeed(12f);
+        flyCam.setRotationSpeed(2f);
+        flyCam.setZoomSpeed(5f);
     }
 }
