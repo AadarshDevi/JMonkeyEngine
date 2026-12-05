@@ -19,6 +19,10 @@ public class Main extends SimpleApplication {
 
         MeshFactory meshFactory = new MeshFactory(assetManager);
 
+        Spatial model1 = meshFactory.loadRemoteModel("https://raw.githubusercontent.com/KhronosGroup/glTF-Sample-Assets/refs/heads/main/");
+        model1.setLocalTranslation(new Vector3f(-4, 0, 0));
+        rootNode.attachChild(model1);
+
         Geometry box1 = meshFactory.createBasicBox(ColorRGBA.Cyan);
         box1.setLocalTranslation(new Vector3f(2, 2, 2));
         rootNode.attachChild(box1);
