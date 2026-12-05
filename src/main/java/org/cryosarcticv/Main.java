@@ -29,5 +29,13 @@ public class Main extends SimpleApplication {
 
         Geometry box2 = meshFactory.createBasicBox(ColorRGBA.Green);
         rootNode.attachChild(box2);
+
+        DirectionalLight sun = new DirectionalLight();
+        sun.setDirection(new Vector3f(-1, -2, -1).normalizeLocal());
+        sun.setColor(ColorRGBA.White);
+        rootNode.addLight(sun);
+        AmbientLight ambient = new AmbientLight();
+        ambient.setColor(ColorRGBA.White.mult(.4f));
+        rootNode.addLight(ambient);
     }
 }
