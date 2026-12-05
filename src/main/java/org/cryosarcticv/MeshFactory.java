@@ -9,9 +9,13 @@ import com.jme3.scene.Geometry;
 import com.jme3.scene.Spatial;
 import com.jme3.scene.shape.Box;
 
-public class MeshBoxFactory {
-    public static Geometry createBasicBox(AssetManager assetManager, ColorRGBA colorRGBA) {
 public class MeshFactory {
+
+    private final AssetManager assetManager;
+
+    public MeshFactory(AssetManager assetManager) {
+        this.assetManager = assetManager;
+    }
 
         Geometry box = new Geometry("Box", new Box(1, 1, 1));
         Material material = new Material(assetManager, "Common/MatDefs/Misc/Unshaded.j3md");
