@@ -1,9 +1,12 @@
 package org.cryosarcticv;
 
 import com.jme3.asset.AssetManager;
+import com.jme3.asset.plugins.UrlLocator;
+import com.jme3.bounding.BoundingBox;
 import com.jme3.material.Material;
 import com.jme3.math.ColorRGBA;
 import com.jme3.scene.Geometry;
+import com.jme3.scene.Spatial;
 import com.jme3.scene.shape.Box;
 
 public class MeshBoxFactory {
