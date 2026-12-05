@@ -11,7 +11,7 @@ public class Main extends SimpleApplication {
     public void simpleInitApp() {
         Geometry box = new Geometry("Box", new Box(1, 1, 1));
         Material material = new Material(assetManager, "Common/MatDefs/Misc/Unshaded.j3md");
-        material.setColor("Color", ColorRGBA.Yellow);
+        material.setColor("Color", ColorRGBA.Cyan);
         box.setMaterial(material);
         rootNode.attachChild(box);
     }
