@@ -18,8 +18,9 @@ public class Main extends SimpleApplication {
         viewPort.setBackgroundColor(new ColorRGBA(.12f, .16f, .22f, 1));
         Geometry box1 = meshFactory.createBasicBox(ColorRGBA.Cyan);
         box1.setLocalTranslation(new Vector3f(2, 2, 2));
-        Geometry box2 = MeshBoxFactory.createBasicBox(assetManager, ColorRGBA.Green);
         rootNode.attachChild(box1);
+
+        Geometry box2 = meshFactory.createBasicBox(ColorRGBA.Green);
         rootNode.attachChild(box2);
     }
 }
