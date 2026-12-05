@@ -27,4 +27,6 @@ public class MeshFactory {
         assetManager.registerLocator(urlPath, UrlLocator.class);
         Spatial model = assetManager.loadModel("Models/BoomBox/glTF-Binary/BoomBox.glb");
         model.updateGeometricState();
+        BoundingBox bounds = new BoundingBox();
+        bounds.mergeLocal(model.getWorldBound());
 }
