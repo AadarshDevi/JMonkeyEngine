@@ -171,3 +171,9 @@ git lfs track
 ```shell
 git add .gitattributes
 ```
+
+## Code Changes
+
+1. App --> Launcher
+2. AppTest --> Launcher
+3. com.example.App --> org.{company}.Launcher
