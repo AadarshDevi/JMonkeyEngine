@@ -8,113 +8,107 @@
 ## Dependencies
 
 ```xml
+<dependencies>
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-core -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-core</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
 
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-core -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-core</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-desktop -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-desktop</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-lwjgl3 -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-lwjgl3</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-plugins -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-plugins</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-jogg -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-jogg</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-effects -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-effects</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-terrain -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-terrain</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-bullet -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-bullet</artifactId>
+        <version>3.3.2-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-bullet-native -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-bullet-native</artifactId>
+        <version>3.3.2-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-networking -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-networking</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-niftygui -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-niftygui</artifactId>
+        <version>3.10.0-stable</version>
+    </dependency>
+
+    <!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-testdata -->
+    <dependency>
+        <groupId>org.jmonkeyengine</groupId>
+        <artifactId>jme3-testdata</artifactId>
+        <version>2026-10-31-3</version>
+        <scope>runtime</scope>
+    </dependency>
+</dependencies>
 ```
 
 ```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-desktop -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-desktop</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-lwjgl3 -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-lwjgl3</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-plugins -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-plugins</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-jogg -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-jogg</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-effects -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-effects</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-terrain -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-terrain</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-bullet -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-bullet</artifactId>
-    <version>3.3.2-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-bullet-native -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-bullet-native</artifactId>
-    <version>3.3.2-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-networking -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-networking</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-niftygui -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-niftygui</artifactId>
-    <version>3.10.0-stable</version>
-</dependency>
-```
-
-```xml
-<!-- Source: https://mvnrepository.com/artifact/org.jmonkeyengine/jme3-testdata -->
-<dependency>
-    <groupId>org.jmonkeyengine</groupId>
-    <artifactId>jme3-testdata</artifactId>
-    <version>2026-10-31-3</version>
-    <scope>runtime</scope>
-</dependency>
+<build>
+    <plugins>
+        <plugin>
+            <groupId>org.codehaus.mojo</groupId>
+            <artifactId>exec-maven-plugin</artifactId>
+            <version>3.5.0</version>
+            <configuration>
+                <mainClass>org.cryosarcticv.Launcher</mainClass>
+            </configuration>
+        </plugin>
+    </plugins>
+</build>
 ```
 
 ## Setup Git
@@ -197,4 +191,12 @@ git add .gitattributes
         }
     }
 
+    ```
+6. Run Main in Launcher
+    ```java
+    public class Launcher {
+        static void main(String[] args) {
+            new Main().start();
+        }
+    }
     ```
