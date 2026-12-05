@@ -17,6 +17,7 @@ public class MeshFactory {
         this.assetManager = assetManager;
     }
 
+    public Geometry createBasicBox(ColorRGBA colorRGBA) {
         Geometry box = new Geometry("Box", new Box(1, 1, 1));
         Material material = new Material(assetManager, "Common/MatDefs/Misc/Unshaded.j3md");
         material.setColor("Color", colorRGBA);
