@@ -16,6 +16,11 @@ public class Main extends SimpleApplication {
         flyCam.setRotationSpeed(2f);
         flyCam.setZoomSpeed(5f);
 
+        // Down = E (up stays on Q)
+        inputManager.deleteMapping("FLYCAM_Lower");
+        inputManager.addMapping("FLYCAM_Lower", new KeyTrigger(KeyInput.KEY_E));
+        inputManager.addListener(flyCam, "FLYCAM_Lower");
+
         viewPort.setBackgroundColor(new ColorRGBA(.12f, .16f, .22f, 1));
 
         MeshFactory meshFactory = new MeshFactory(assetManager);
